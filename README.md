@@ -1,7 +1,7 @@
 # Hi, I'm Brenda Chemutai 👋
 
 **Data Science | Software Engineering | AI & Data Labelling Specialist**  
-📍 Nairobi, Kenya | 🔗 [GitHub](https://github.com/Brenda-Hope) | ✉️ [your-email@example.com](mailto:brendamesis@gmail.com)
+📍 Nairobi, Kenya | 🔗 [GitHub](https://github.com/Brenda-Hope) | ✉️ [brendamesis@gmail.com]
 
 I am a detail-oriented **BSc in Mathematics and Computer Science (Software Engineering)** graduate from Kenya Methodist University, with specialized **Data Science** training from Moringa School. I help teams turn raw, messy datasets into clean, accurate, and model-ready data—and build reliable software solutions around them.
 
@@ -17,8 +17,6 @@ I am a detail-oriented **BSc in Mathematics and Computer Science (Software Engin
 ---
 
 ### 📂 Featured Projects
-
-## *Tip: Replace the placeholders below with 2–4 real repositories from your GitHub so clients can click straight into your work.*
 
 1. **[Project Name — e.g., Data Cleaning & EDA Notebook]**  
    *Tools: Python, Pandas, Matplotlib / Jupyter Notebook*  
